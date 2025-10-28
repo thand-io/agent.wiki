@@ -2,7 +2,7 @@ Welcome to the agent wiki!
 
 ## Documentation
 
-Full documentation can be found at [docs](https://docs.thand.io).
+Full documentation can be found at [docs.thand.io](https://docs.thand.io).
 
 - [Quick Start](http://docs.thand.io/getting-started.html)
 - [Self-Hosting](http://docs.thand.io/environments/)
